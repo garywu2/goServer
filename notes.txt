@@ -1,0 +1,1 @@
+Errors in 400 range are user errors indicating that users are using our api in a weird way 
